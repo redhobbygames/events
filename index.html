@@ -162,6 +162,62 @@
   .info-card strong { color: var(--fg); }
   .info-card p + p { margin-top: 8px; }
 
+  /* ── Facebook carousel ── */
+  .fb-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+
+  .fb-head .section-label { margin-bottom: 0; }
+
+  .fb-nav { display: flex; gap: 6px; }
+
+  .fb-nav button {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    color: var(--fg);
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  .fb-nav button:hover { border-color: var(--red); color: var(--red2); }
+
+  .fb-track {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding-bottom: 8px;
+    scrollbar-width: thin;
+  }
+
+  /* Facebook posts are at least 350px wide: on phones, use the screen's side margins */
+  @media (max-width: 420px) {
+    .fb-track {
+      margin-inline: -16px;
+      padding-inline: 8px;
+      scroll-padding-inline: 8px;
+    }
+  }
+
+  .fb-slide {
+    flex: 0 0 350px;
+    scroll-snap-align: start;
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    min-height: 200px;
+  }
+
+  .fb-slide blockquote { margin: 0; padding: 16px; font-size: 13px; }
+  .fb-slide blockquote a { color: #1c1c1c; }
+
   /* ── Event Cards ── */
   .events-list {
     display: flex;
@@ -323,6 +379,23 @@
   </section>
 
   <section class="events-section">
+    <div class="fb-head">
+      <div class="section-label">Latest from Facebook</div>
+      <div class="fb-nav">
+        <button type="button" aria-label="Previous posts" onclick="fbScroll(-1)">‹</button>
+        <button type="button" aria-label="Next posts" onclick="fbScroll(1)">›</button>
+      </div>
+    </div>
+    <div class="fb-track" id="fb-track">
+        <div class="fb-slide"><div class="fb-post" data-href="https://www.facebook.com/permalink.php?story_fbid=pfbid043pXdNwscHvZL8RLC6qge9TB14XGGNXgW4EdqVyrMx8pr1QfxhBP5rotx2eY8Yool&amp;id=61558516792128" data-width="350" data-show-text="true"><blockquote cite="https://www.facebook.com/permalink.php?story_fbid=pfbid043pXdNwscHvZL8RLC6qge9TB14XGGNXgW4EdqVyrMx8pr1QfxhBP5rotx2eY8Yool&amp;id=61558516792128" class="fb-xfbml-parse-ignore"><a href="https://www.facebook.com/permalink.php?story_fbid=pfbid043pXdNwscHvZL8RLC6qge9TB14XGGNXgW4EdqVyrMx8pr1QfxhBP5rotx2eY8Yool&amp;id=61558516792128" target="_blank" rel="noopener">View this post on Facebook</a></blockquote></div></div>
+        <div class="fb-slide"><div class="fb-post" data-href="https://www.facebook.com/permalink.php?story_fbid=pfbid0MJx3EUEyp6974JdiCCsMgTbsBfEVRdT31myMEMpUwFH42WnAL51PRNiaifWa3JSJl&amp;id=61558516792128" data-width="350" data-show-text="true"><blockquote cite="https://www.facebook.com/permalink.php?story_fbid=pfbid0MJx3EUEyp6974JdiCCsMgTbsBfEVRdT31myMEMpUwFH42WnAL51PRNiaifWa3JSJl&amp;id=61558516792128" class="fb-xfbml-parse-ignore"><a href="https://www.facebook.com/permalink.php?story_fbid=pfbid0MJx3EUEyp6974JdiCCsMgTbsBfEVRdT31myMEMpUwFH42WnAL51PRNiaifWa3JSJl&amp;id=61558516792128" target="_blank" rel="noopener">View this post on Facebook</a></blockquote></div></div>
+        <div class="fb-slide"><div class="fb-post" data-href="https://www.facebook.com/permalink.php?story_fbid=pfbid0gbUkUxbcLS7mTXzgD8LfZKBFqug3H2X8ERdif6pY7Gyu974xpw1LE9yevP5tyovBl&amp;id=61558516792128" data-width="350" data-show-text="true"><blockquote cite="https://www.facebook.com/permalink.php?story_fbid=pfbid0gbUkUxbcLS7mTXzgD8LfZKBFqug3H2X8ERdif6pY7Gyu974xpw1LE9yevP5tyovBl&amp;id=61558516792128" class="fb-xfbml-parse-ignore"><a href="https://www.facebook.com/permalink.php?story_fbid=pfbid0gbUkUxbcLS7mTXzgD8LfZKBFqug3H2X8ERdif6pY7Gyu974xpw1LE9yevP5tyovBl&amp;id=61558516792128" target="_blank" rel="noopener">View this post on Facebook</a></blockquote></div></div>
+        <div class="fb-slide"><div class="fb-post" data-href="https://www.facebook.com/permalink.php?story_fbid=pfbid0Abeq2Fv2UuYDBQ8pKGkRgn7mWwYg3AroJS5wurXvVEaZTkW4EsBaQ6Z9e1FKTUVQl&amp;id=61558516792128" data-width="350" data-show-text="true"><blockquote cite="https://www.facebook.com/permalink.php?story_fbid=pfbid0Abeq2Fv2UuYDBQ8pKGkRgn7mWwYg3AroJS5wurXvVEaZTkW4EsBaQ6Z9e1FKTUVQl&amp;id=61558516792128" class="fb-xfbml-parse-ignore"><a href="https://www.facebook.com/permalink.php?story_fbid=pfbid0Abeq2Fv2UuYDBQ8pKGkRgn7mWwYg3AroJS5wurXvVEaZTkW4EsBaQ6Z9e1FKTUVQl&amp;id=61558516792128" target="_blank" rel="noopener">View this post on Facebook</a></blockquote></div></div>
+    </div>
+    <p class="op-note">See all our updates on <a href="https://www.facebook.com/profile.php?id=61558516792128" target="_blank" rel="noopener">our Facebook Page</a>.</p>
+  </section>
+
+  <section class="events-section">
   <div class="section-label">Past Events</div>
   <div class="events-list">
     <a href="/lorcana" class="event-card">
@@ -343,5 +416,13 @@
   113 Eunos Ave 3, Gordon Industrial Building, #05-12, S409838<br>
   &copy; 2026 Red Hobby Games. All rights reserved.
 </footer>
+<div id="fb-root"></div>
+<script>
+  function fbScroll(dir) {
+    const t = document.getElementById('fb-track');
+    t.scrollBy({ left: dir * 362, behavior: 'smooth' });
+  }
+</script>
+<script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_GB/sdk.js#xfbml=1&amp;version=v19.0"></script>
 </body>
 </html>
