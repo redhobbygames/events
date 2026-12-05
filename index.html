@@ -126,6 +126,42 @@
     margin-bottom: 12px;
   }
 
+  .op-intro {
+    font-size: 14px;
+    color: #cccccc;
+    margin-bottom: 14px;
+  }
+
+  .events-section + .events-section { margin-top: 28px; }
+
+  .event-when {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--red2);
+    margin-top: 2px;
+  }
+
+  .op-note {
+    font-size: 12px;
+    color: var(--fg2);
+    margin-top: 12px;
+  }
+
+  .op-note a, .info-card a { color: #dddddd; font-weight: 600; text-decoration: none; border-bottom: 1px solid #555; }
+  .op-note a:hover, .info-card a:hover { color: var(--red2); border-color: var(--red2); }
+
+  .info-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 18px;
+    font-size: 14px;
+    color: #cccccc;
+  }
+
+  .info-card strong { color: var(--fg); }
+  .info-card p + p { margin-top: 8px; }
+
   /* ── Event Cards ── */
   .events-list {
     display: flex;
@@ -251,6 +287,42 @@
 </header>
 
 <main class="main-content">
+  <section class="events-section">
+    <div class="section-label">Play With Us</div>
+    <p class="op-intro">We're an official Organised Play store for Disney Lorcana and Riftbound. Find a game, meet other players or compete in official events: see our event schedules below.</p>
+    <div class="events-list">
+      <a href="https://tcg.ravensburgerplay.com/stores/f3c8f9ab-09ee-4a2b-833d-0b7862e7c4d4" class="event-card" target="_blank" rel="noopener">
+        <div class="event-icon">✨</div>
+        <div class="event-info">
+          <div class="event-name">Disney Lorcana Events</div>
+          <div class="event-when">Weekly play: every Saturday, 2:30pm</div>
+          <div class="event-meta">Sign up on Ravensburger Play Hub</div>
+        </div>
+        <div class="event-arrow">↗</div>
+      </a>
+      <a href="https://riftbound.org/events/stores/red-hobby-games-singapore" class="event-card" target="_blank" rel="noopener">
+        <div class="event-icon">⚔️</div>
+        <div class="event-info">
+          <div class="event-name">Riftbound Events</div>
+          <div class="event-when">Nexus Nights: every Friday, 7:30pm</div>
+          <div class="event-meta">Sign up on riftbound.org</div>
+        </div>
+        <div class="event-arrow">↗</div>
+      </a>
+    </div>
+    <p class="op-note">Timings can change and we run special events too, so please check the event pages above for exact dates, times and details. Questions? Message us on <a href="https://wa.me/6589050769" target="_blank" rel="noopener">WhatsApp</a> or <a href="https://t.me/Red_Hobby_Games" target="_blank" rel="noopener">Telegram</a>.</p>
+  </section>
+
+  <section class="events-section">
+    <div class="section-label">Visit Us</div>
+    <div class="info-card">
+      <p><strong>📍 113 Eunos Ave 3, Gordon Industrial Building, #05-12, Singapore 409838</strong></p>
+      <p>🚇 Five minutes' walk from Paya Lebar MRT station.</p>
+      <p><a href="https://maps.app.goo.gl/PJPkW9eXRDUGsZ6M8" target="_blank" rel="noopener">Open in Google Maps ↗</a></p>
+    </div>
+  </section>
+
+  <section class="events-section">
   <div class="section-label">Past Events</div>
   <div class="events-list">
     <a href="/lorcana" class="event-card">
@@ -263,6 +335,7 @@
       <div class="event-arrow">›</div>
     </a>
   </div>
+  </section>
 </main>
 
 <footer class="page-footer">
